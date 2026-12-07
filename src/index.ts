@@ -16,3 +16,8 @@ export {
 } from './fastify.js';
 export { createMetricsRegistry, registerMetricsRoute, type AltheaMetrics } from './metrics.js';
 export { initSentry, type InitSentryOptions, type SentryHandle } from './sentry.js';
+export {
+  AltheaAuthGuard,
+  createNestHealthHandlers,
+  type NestExecutionContextLike,
+} from './nest.js';
