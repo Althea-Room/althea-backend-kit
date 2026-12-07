@@ -1,6 +1,6 @@
 {
   "name": "@althea-room/backend-kit",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Shared Fastify, PG, health, observability, and Core introspection primitives for Althea backends",
   "repository": {
     "type": "git",
@@ -34,7 +34,6 @@
   },
   "scripts": {
     "build": "tsup",
-    "prepare": "tsup",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "ci": "npm run typecheck && npm test && npm run build"
